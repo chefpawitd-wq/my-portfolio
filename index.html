@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Portfolio ของฉัน</title>
+
+    <style>
+        p {
+    line-height: 1.6;
+    font-size: 16px;
+}
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7fb;
+            text-align: center;
+            padding: 40px;
+            color: #333;
+        }
+
+   img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 20px auto;
+}
+
+
+        h1 {
+            color: #333;
+        }
+
+        .box {
+            background-color: white;
+            padding: 25px;
+            margin: 25px auto;
+            width: 320px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0,08);
+        }
+
+        button {
+            padding: 12px 24px;
+            font-size: 16px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+            transform: scale(1.05);
+        }
+
+        h1 {
+            margin-bottom: 10px;
+        }
+
+        p {line-height: 1.6;
+        }
+
+        .project {
+            background-color: #ffffff;
+            padding: 15px;
+            margin: 15px auto;
+            width: 300px;
+            border-radius: 10px;
+            text-align: left;
+        }
+
+        .project h4 {
+            margin: 0;
+            color: #007bff;
+        }
+
+        .project p {
+            font-size: 14px;
+        }
+input, textarea {
+    width: 90px;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+    </style>
+</head>
+
+<body>
+
+    <h1>Hello my name is Chef</h1>
+    <p>Secondary 3 students interested in UX / UI / Frontend</p>
+
+    <img src="me2.jpg.jpg" alt="รูปของฉัน">
+
+    <div class="box">
+        <h3>ความสามารถ</h3>
+        <p>• HTML / CSS</p>
+        <p>• JavaScript พื้นฐาน</p>
+        <p>• ออกแบบเว็บ</p>
+    </div>
+
+    <div class="box">
+        <h3>ผลงานของฉัน</h3>
+
+        <div class="project">
+            <h4>Portfolio เว็บแรก</h4>
+            <p>เว็บแนะนำตัวเอง เขียนด้วย HTML, CSS และ JavaScript</p>
+        </div>
+    </div>
+
+    <button onclick="contact()">ติดต่อฉัน</button>
+
+    <script>
+        function contact() {
+            alert("ติดต่อได้ที่: Chefpawitd@gmail.com");
+        }
+    </script>
+<div class="box">
+    <h3>ติดต่อฉัน</h3>
+
+    <input type="text" placeholder="ชื่อของคุณ"><br><br>
+    <input type="email"placeholder="อีเมลของคุณ"><br><br>
+    <textarea placeholder="ข้อความ..." rows="4"></textarea><br>
+
+    <button onclick="sendMessage()">ส่งข้อความ</button>
+</div>
+
+<script>
+    function sendMessage() {
+        alert("ส่งข้อความเรียบร้อยแล้ว ขอบคคุณครับ 🙏")
+    }
+</script>
+</body>
+</html>
